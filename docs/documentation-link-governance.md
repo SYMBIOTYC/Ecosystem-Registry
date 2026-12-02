@@ -12,9 +12,9 @@ Every active repository and every independently maintained submodule, service, t
 
 | Destination | Canonical URL | Authority |
 |---|---|---|
-| Private Cloud Wiki | https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI | Private platform architecture, operational procedures, internal sector trees |
+| Private Cloud Wiki | Access-controlled destination; resolve from the private registry and include only in authorized private READMEs unless public disclosure is explicitly approved | Private platform architecture, operational procedures, internal sector trees |
 | Public API Wiki source | https://github.com/SYMBIOTYC/CLOUD | Public-safe API, agent, component and TechMap catalogs |
-| Public Site | https://symbiotyc.github.io/CLOUD/ | Published public documentation site; live publication must be monitored separately |
+| Public Site | https://symbiotyc.github.io/CLOUD/ | Intended GitHub Pages URL; live publication is NOT VERIFIED. The public API Wiki README states that Pages source must be set to GitHub Actions before deployment can publish. |
 | Cloud implementation | https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD | Private platform implementation |
 | Ecosystem Registry | https://github.com/SYMBIOTYC/Ecosystem-Registry | Repository/component inventory and relationship metadata |
 
@@ -42,7 +42,7 @@ For a standalone submodule/service/tool with its own README, add the same sectio
 ## 4. Visibility and confidentiality rules
 
 - **Private repositories:** may link to private Wiki sections, branch trees, and directories that the reader is authorized to access, plus the public API Wiki and Public Site.
-- **Public repositories:** may link to public sector pages and the public API Wiki. They may include the private Wiki landing page as an access-controlled destination only when the organization explicitly permits disclosure of that repository's existence. Do not expose private deep paths, internal branch names, unpublished API routes, secrets, customer data, private logs, or private artifact locations in public README files.
+- **Public repositories:** default to public sector pages, the public API Wiki, and the Public Site target. Do not include the private Wiki URL unless the organization explicitly approves disclosure of the private repository's existence. Never expose private deep paths, internal branch names, unpublished API routes, secrets, customer data, private logs, or private artifact locations in public README files.
 - **Private documentation is never made public to satisfy link completeness.** A 401/403 for an unauthorized reader is an access boundary, not a broken link.
 - Public and private link sets must be generated from visibility-aware metadata, not copied blindly between repositories.
 
