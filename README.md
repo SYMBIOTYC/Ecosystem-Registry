@@ -7,6 +7,8 @@ Canonical inventory for the SYMBIOTYC technology ecosystem and explicitly relate
 **Repository metadata records:** 85
 
 ## Start here
+- [Platform Version Registry](registry/platform-versions.yaml) — evidence-backed source revisions, explicit unknown deployed/desired versions, and dependency references for the first Cloud platform component set.
+
 - [Asset records](registry/records.csv)
 - [Repository inventory](registry/repositories.csv)
 - [Canonical Tool and Skill Registry](registry/tools.yaml)
