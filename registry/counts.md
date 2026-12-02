@@ -1,16 +1,16 @@
-# Snapshot counts — 2026-11-28
+# Snapshot counts — 2026-12-02
 
 ## GitHub repository inventory
 | Owner | Repositories visible |
 |---|---:|
-| `SYMBIOTYC` | 18 |
+| `SYMBIOTYC` | 19 |
 | `SpineAnimator` | 18 |
 | `vladleopold` | 44 |
 | `ukraine-devs` | 2 |
 | `awesome-selfhosted` | 2 |
-| **Total repository records** | **84** |
+| **Total repository records** | **85** |
 
-The two `awesome-selfhosted` repositories are external partner catalog sources, not SYMBIOTYC-owned repositories. These are repository metadata records, not distinct products or production services. The vladleopold inventory is owner-scoped and is not automatically attributed to SYMBIOTYC. Private repositories are included only as metadata; no private source is reproduced.
+The SYMBIOTYC owner-scope count was reconciled against GitHub on 2026-12-02; the newly recorded repository is `SYMBIOTYC/GROUP`. The two `awesome-selfhosted` repositories are external partner catalog sources, not SYMBIOTYC-owned repositories. These are repository metadata records, not distinct products or production services. The vladleopold inventory is owner-scoped and is not automatically attributed to SYMBIOTYC. Private repositories are included only as metadata; no private source is reproduced.
 
 ## Asset records by type
 | Type | Count |
