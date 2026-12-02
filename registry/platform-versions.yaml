@@ -18,6 +18,28 @@ evidence_policy:
   source_revision_proves_deployment: false
   hosted_ci_proves_persistent_compute: false
   unknown_values_must_remain_null: true
+provider_snapshots:
+  - provider: "cloudflare"
+    scope: "primary_account"
+    observed_at_utc: "2026-12-02"
+    snapshot_ref: "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/26572b141101b675007325ebbecb104d2ce1168f/registry/cloudflare-primary-runtime-2026-12-02.json"
+    audit_ref: "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/26572b141101b675007325ebbecb104d2ce1168f/docs/cloudflare-primary-runtime-inventory-2026-12-02.md"
+    resource_counts:
+      workers: 16
+      d1_databases: 8
+      kv_namespaces: 6
+      queues: 2
+      durable_object_namespaces: 1
+    version_semantics:
+      worker_version_number: "Cloudflare sequential provider version, not semantic application version."
+      worker_version_id: "Immutable provider version identifier."
+      deployment_id: "Provider deployment record identifier."
+      traffic_percentage: "Routing allocation only; not health or E2E verification."
+      compatibility_date: "Workers runtime compatibility target, not application release."
+      d1_provider_version: "Provider API field, not application release version."
+    health_status: "not_checked"
+    source_to_deployment_alignment: "unverified"
+
 components:
   - component_id: "repo.symbiotyc-cloud"
     name: "SYMBIOTYC Cloud Worker Platform"
