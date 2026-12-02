@@ -78,7 +78,12 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
 
     def test_snapshot_counts_match_asset_inventory(self):
         counts = (ROOT / "registry" / "counts.md").read_text(encoding="utf-8")
-        self.assertIn("**Total repository records** | **84**", counts)
+        with (ROOT / "registry" / "repositories.csv").open(encoding="utf-8", newline="") as stream:
+            repositories = list(csv.DictReader(stream))
+        self.assertEqual(len(repositories), 85)
+        self.assertEqual(sum(row["owner"] == "SYMBIOTYC" for row in repositories), 19)
+        self.assertIn("| `SYMBIOTYC` | 19 |", counts)
+        self.assertIn("**Total repository records** | **85**", counts)
         self.assertIn("**Total** | **72**", counts)
 
 

@@ -2,9 +2,9 @@
 
 Canonical inventory for the SYMBIOTYC technology ecosystem and explicitly related projects.
 
-**Snapshot:** 2026-11-28  
+**Snapshot:** 2026-12-02  
 **Asset records:** 72  
-**Repository metadata records:** 84
+**Repository metadata records:** 85
 
 ## Start here
 - [Asset records](registry/records.csv)
