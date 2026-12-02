@@ -1,0 +1,304 @@
+schema_version: 1
+snapshot_date: "2026-12-02"
+registry: "SYMBIOTYC Platform Version Registry"
+authority:
+  canonical_repository: "SYMBIOTYC/Ecosystem-Registry"
+  related_infrastructure_snapshot: "SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI:registry/infrastructure.yaml"
+  wiki_contract: "SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI:Architecture/PLATFORM_VERSION_REGISTRY_CONTRACT.md"
+version_semantics:
+  source_revision: "Immutable Git commit SHA observed on the source repository default branch."
+  package_version: "Semantic package version read from a package manifest or release; null when absent."
+  artifact_digest: "Immutable build artifact digest; null until produced and read back."
+  deployed_version: "Runtime-observed deployed release; null until authoritative provider readback identifies it."
+  desired_version: "Policy-selected target release; null until an approved release plan sets it."
+  upstream_version: "Latest relevant upstream release; null until upstream provenance is established."
+evidence_policy:
+  secrets_included: false
+  runtime_version_from_readme_allowed: false
+  source_revision_proves_deployment: false
+  hosted_ci_proves_persistent_compute: false
+  unknown_values_must_remain_null: true
+components:
+  - component_id: "repo.symbiotyc-cloud"
+    name: "SYMBIOTYC Cloud Worker Platform"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/SYMBIOTYC-CLOUD"
+      default_branch: "main"
+      commit_sha: "d77a10acafbf338d340a4ca1ee81baba34e28a6e"
+      commit_date_utc: "2026-12-02T15:30:37Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "d77a10acafbf338d340a4ca1ee81baba34e28a6e"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "documented_deployed_unverified"
+      note: "Infrastructure snapshot documents deployed Workers with authentication blockers; this source commit is not proven to be the deployed revision."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD/commit/d77a10acafbf338d340a4ca1ee81baba34e28a6e"
+      - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD/blob/main/package.json"
+      - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/registry/infrastructure.yaml"
+
+  - component_id: "repo.symbiotyc-group"
+    name: "SYMBIOTYC GROUP Compute Control Plane"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/GROUP"
+      default_branch: "main"
+      commit_sha: "c940786ac3edc7f725bdbf984ade2b63137456f7"
+      commit_date_utc: "2026-11-29T17:45:09Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "c940786ac3edc7f725bdbf984ade2b63137456f7"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "documented_deployed_unverified"
+      note: "README documents a deployed Worker and D1 binding; scheduler, dispatcher, Worker agent and production dispatch remain disabled pending acceptance gates."
+    contract_versions:
+      - "symbiotyc.compute.v1"
+    dependencies:
+      - component_id: "repo.symbiotyc-cloud-compute"
+        relationship: "worker-class-coordination"
+        evidence_ref: "https://github.com/SYMBIOTYC/GROUP/blob/main/README.md"
+      - component_id: "repo.symbiotyc-cloud-cpu"
+        relationship: "worker-class-coordination"
+        evidence_ref: "https://github.com/SYMBIOTYC/GROUP/blob/main/README.md"
+      - component_id: "repo.symbiotyc-cloud-vps"
+        relationship: "worker-class-coordination"
+        evidence_ref: "https://github.com/SYMBIOTYC/GROUP/blob/main/README.md"
+    evidence:
+      - "https://github.com/SYMBIOTYC/GROUP/commit/c940786ac3edc7f725bdbf984ade2b63137456f7"
+      - "https://github.com/SYMBIOTYC/GROUP/blob/main/README.md"
+      - "https://github.com/SYMBIOTYC/GROUP/blob/main/wrangler.jsonc"
+
+  - component_id: "repo.symbiotyc-cloud-compute"
+    name: "CLOUD-COMPUTE Contracts and CI"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/CLOUD-COMPUTE"
+      default_branch: "main"
+      commit_sha: "a28a54e625e8216ad1321a983d01ac8b2c12d5c3"
+      commit_date_utc: "2026-11-28T11:27:34Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "a28a54e625e8216ad1321a983d01ac8b2c12d5c3"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "ephemeral_ci_only"
+      note: "Repository README describes GitHub-hosted Ubuntu CI as ephemeral and does not prove persistent compute or production dispatch."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/CLOUD-COMPUTE/commit/a28a54e625e8216ad1321a983d01ac8b2c12d5c3"
+      - "https://github.com/SYMBIOTYC/CLOUD-COMPUTE/blob/main/README.md"
+
+  - component_id: "repo.symbiotyc-cloud-cpu"
+    name: "CLOUD-CPU Worker Class"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/CLOUD-CPU"
+      default_branch: "main"
+      commit_sha: "87487674cad9d3915afbe5998a1424e7328a79de"
+      commit_date_utc: "2026-11-28T11:27:38Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "87487674cad9d3915afbe5998a1424e7328a79de"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "not_deployed"
+      note: "README explicitly describes a bootstrap surface without a production scheduler, worker pool or job service."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/CLOUD-CPU/commit/87487674cad9d3915afbe5998a1424e7328a79de"
+      - "https://github.com/SYMBIOTYC/CLOUD-CPU/blob/main/README.md"
+
+  - component_id: "repo.symbiotyc-cloud-vps"
+    name: "CLOUD-VPS Worker Class"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/CLOUD-VPS"
+      default_branch: "main"
+      commit_sha: "d5418b41ef97a2453a8be7859ab2fa3191a6fc7d"
+      commit_date_utc: "2026-11-28T11:27:36Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "d5418b41ef97a2453a8be7859ab2fa3191a6fc7d"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "not_provisioned"
+      note: "README describes a VPS/edge bootstrap contract and explicitly says it does not provision or operate production servers."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/CLOUD-VPS/commit/d5418b41ef97a2453a8be7859ab2fa3191a6fc7d"
+      - "https://github.com/SYMBIOTYC/CLOUD-VPS/blob/main/README.md"
+
+  - component_id: "repo.symbiotyc-worker-registry"
+    name: "Worker Registry API Contract"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/Worker-Registry"
+      default_branch: "main"
+      commit_sha: "e0bcb297163ed390857d8e969d2e79108cdaf97a"
+      commit_date_utc: "2026-11-29T09:19:41Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "e0bcb297163ed390857d8e969d2e79108cdaf97a"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "not_deployed"
+      note: "README describes lifecycle source and tests, but no deployed registry service, HTTP handlers or persistent database."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/Worker-Registry/commit/e0bcb297163ed390857d8e969d2e79108cdaf97a"
+      - "https://github.com/SYMBIOTYC/Worker-Registry/blob/main/README.md"
+
+  - component_id: "repo.symbiotyc-ecosystem-registry"
+    name: "Ecosystem Registry"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/Ecosystem-Registry"
+      default_branch: "main"
+      commit_sha: "e8e1ff20057bbcc3b3f7f9c75760bd74d19518cc"
+      commit_date_utc: "2026-12-02T15:33:58Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "e8e1ff20057bbcc3b3f7f9c75760bd74d19518cc"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "unknown"
+      note: "Canonical repository and validation workflow; no deployed service version is defined."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/Ecosystem-Registry/commit/e8e1ff20057bbcc3b3f7c9c75760bd74d19518cc"
+      - "https://github.com/SYMBIOTYC/Ecosystem-Registry/blob/main/.github/workflows/registry-validation.yml"
+
+  - component_id: "repo.symbiotyc-plugins-public"
+    name: "SYMBIOTYC Public Plugin Runtime"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/PLUGINS"
+      default_branch: "main"
+      commit_sha: "fe830e3e8034e8425e8963f284b2981d09d75b7b"
+      commit_date_utc: "2026-11-29T09:55:52Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "fe830e3e8034e8425e8963f284b2981d09d75b7b"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "unknown"
+      note: "Source repository is present; production deployment/version alignment has not been established in this pass."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/PLUGINS/commit/fe830e3e8034e8425e8963f284b2981d09d75b7b"
+      - "https://github.com/SYMBIOTYC/PLUGINS/blob/main/docs/tool-invocation-runtime-v1.md"
+
+  - component_id: "repo.symbiotyc-plugins-private"
+    name: "SYMBIOTYC Private Plugin Backend"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/SYMBIOTYC-PLUGINS"
+      default_branch: "main"
+      commit_sha: "123833635f0409933c661fdbef6efe5283ba2961"
+      commit_date_utc: "2026-11-28T07:53:28Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "123833635f0409933c661fdbef6efe5283ba2961"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "unknown"
+      note: "Private source is inventoried by metadata only; no production package/deployment version is asserted."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/commit/123833635f0409933c661fdbef6efe5283ba2961"
+
+  - component_id: "repo.symbiotyc-cloud-wiki"
+    name: "SYMBIOTYC Cloud Wiki"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI"
+      default_branch: "main"
+      commit_sha: "e81bc7e6f07c779524052d73a07d692d0cbbd26f"
+      commit_date_utc: "2026-12-02T15:36:16Z"
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: "e81bc7e6f07c779524052d73a07d692d0cbbd26f"
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "unknown"
+      note: "Documentation repository; Git commit is its source revision, not a deployed software release."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/commit/e81bc7e6f07c779524052d73a07d692d0cbbd26f"
+
+  - component_id: "repo.symbiotyc-cloud-public"
+    name: "SYMBIOTYC CLOUD Public Interface"
+    kind: "repository"
+    source:
+      repository: "SYMBIOTYC/CLOUD"
+      default_branch: "main"
+      commit_sha: null
+      commit_date_utc: null
+      observed_at_utc: "2026-12-02"
+    versions:
+      source_revision: null
+      package_version: null
+      artifact_digest: null
+      deployed_version: null
+      desired_version: null
+      upstream_version: null
+    runtime:
+      status: "empty_repository"
+      note: "GitHub API returned an empty repository (409 on main commit lookup); no source revision or runtime version is available."
+    contract_versions: []
+    dependencies: []
+    evidence:
+      - "https://github.com/SYMBIOTYC/CLOUD"
