@@ -7,6 +7,7 @@ Canonical inventory for the SYMBIOTYC technology ecosystem and explicitly relate
 **Repository metadata records:** 85
 
 ## Start here
+- [Documentation Link Governance](docs/documentation-link-governance.md) — mandatory README navigation contract, public/private link boundaries, sector mapping, CI audit design and rollout acceptance criteria.
 - [Platform Version Registry](registry/platform-versions.yaml) — evidence-backed source revisions, explicit unknown deployed/desired versions, and dependency references for the first Cloud platform component set.
 - [Platform Version Registry operations](docs/platform-version-registry.md) — field semantics, runtime evidence rules, update procedure and v1 limitations.
 
