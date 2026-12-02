@@ -87,5 +87,45 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
         self.assertIn("**Total** | **72**", counts)
 
 
+    def test_platform_version_registry_preserves_source_and_runtime_version_boundaries(self):
+        registry = yaml.safe_load((ROOT / "registry" / "platform-versions.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(registry["schema_version"], 1)
+        self.assertEqual(registry["snapshot_date"], "2026-12-02")
+        components = registry["components"]
+        self.assertGreaterEqual(len(components), 8)
+
+        ids = [component["component_id"] for component in components]
+        self.assertEqual(len(ids), len(set(ids)))
+        known_ids = set(ids)
+        allowed_runtime_states = {
+            "unknown",
+            "documented_deployed_unverified",
+            "ephemeral_ci_only",
+            "not_deployed",
+            "not_provisioned",
+            "empty_repository",
+        }
+
+        for component in components:
+            self.assertTrue(component["name"])
+            self.assertEqual(component["kind"], "repository")
+            source = component["source"]
+            self.assertTrue(source["repository"].startswith("SYMBIOTYC/"))
+            self.assertTrue(source["default_branch"])
+            revision = source.get("commit_sha")
+            if revision is not None:
+                self.assertRegex(revision, r"^[0-9a-f]{40}$")
+            versions = component["versions"]
+            for field in ("source_revision", "package_version", "artifact_digest", "deployed_version", "desired_version", "upstream_version"):
+                self.assertIn(field, versions)
+            self.assertEqual(versions["source_revision"], revision)
+            self.assertIn(component["runtime"]["status"], allowed_runtime_states)
+            self.assertTrue(component["evidence"])
+            for dependency in component.get("dependencies", []):
+                self.assertIn(dependency["component_id"], known_ids)
+                self.assertTrue(dependency["evidence_ref"])
+        self.assertTrue(all(c["versions"]["deployed_version"] is None for c in components))
+
+
 if __name__ == "__main__":
     unittest.main()
