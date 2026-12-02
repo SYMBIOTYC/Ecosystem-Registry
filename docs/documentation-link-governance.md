@@ -19,7 +19,6 @@ Every active repository and every independently maintained submodule, service, t
 | Ecosystem Registry | https://github.com/SYMBIOTYC/Ecosystem-Registry | Repository/component inventory and relationship metadata |
 
 Known sector entry points must be linked by the component README when relevant. Example: Compute Infrastructure index:
-https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/Architecture/Compute-Infrastructure/README.md
 
 Do not fabricate sector paths, branch names, anchors, API endpoints, or deployment URLs. Resolve them from the canonical Wiki tree, source repository, or registry and record verification evidence.
 
@@ -30,7 +29,7 @@ Every in-scope repository root README must contain a section titled exactly:
 `## SYMBIOTYC Cloud — Documentation & Integration`
 
 That section must include:
-- Private Cloud Wiki landing page (access-controlled).
+- Private Cloud Wiki landing page only in private repositories; public disclosure requires explicit approval.
 - Public API Wiki source.
 - Public Site link with the exact visible label `Public Site`.
 - The component's relevant sector Wiki index or canonical directory.
@@ -52,9 +51,10 @@ For a standalone submodule/service/tool with its own README, add the same sectio
 ## SYMBIOTYC Cloud — Documentation & Integration
 
 ### Canonical Documentation
-- [Private Cloud Wiki (access-controlled)](https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI)
 - [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
 - [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+Private Wiki links are added only to authorized private READMEs using the URL recorded in the private registry.
 
 ### Component Documentation
 - Sector: <verified sector name>
@@ -63,7 +63,7 @@ For a standalone submodule/service/tool with its own README, add the same sectio
 - Related services: <verified repository/service links>
 
 ### Ownership
-- Platform architecture: SYMBIOTYC-CLOUD-WIKI
+- Platform architecture: private Cloud Wiki
 - Public API contracts and catalogs: SYMBIOTYC/CLOUD
 - Component implementation: this repository
 - Cross-project inventory and relationships: SYMBIOTYC/Ecosystem-Registry
