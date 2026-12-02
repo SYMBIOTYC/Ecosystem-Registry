@@ -125,6 +125,14 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
                 self.assertIn(dependency["component_id"], known_ids)
                 self.assertTrue(dependency["evidence_ref"])
         self.assertTrue(all(c["versions"]["deployed_version"] is None for c in components))
+        provider_snapshots = registry["provider_snapshots"]
+        self.assertEqual(len(provider_snapshots), 1)
+        cloudflare = provider_snapshots[0]
+        self.assertEqual(cloudflare["provider"], "cloudflare")
+        self.assertEqual(cloudflare["scope"], "primary_account")
+        self.assertEqual(cloudflare["resource_counts"], {"workers": 16, "d1_databases": 8, "kv_namespaces": 6, "queues": 2, "durable_object_namespaces": 1})
+        self.assertTrue(cloudflare["snapshot_ref"].endswith("cloudflare-primary-runtime-2026-12-02.json"))
+        self.assertEqual(cloudflare["health_status"], "not_checked")
 
 
 if __name__ == "__main__":
