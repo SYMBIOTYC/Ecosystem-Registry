@@ -73,3 +73,18 @@ Important constraints:
 - Add scheduled reconciliation only after rate limits, stale-state handling, idempotency and audit are covered by tests.
 
 This v1 is a source-backed foundation, not a claim that the entire cloud platform is already under live version control.
+
+## Provider runtime snapshot
+
+The canonical version registry now links an immutable, read-only snapshot of the primary Cloudflare account: 16 Workers, 8 D1 databases, 6 KV namespaces, 2 Queues and 1 Durable Object namespace. The snapshot records each Worker’s latest Cloudflare version number/ID, deployment ID, deployment timestamp, traffic allocation, compatibility date, script tag and etag.
+
+The snapshot is pinned to a Wiki commit rather than a mutable branch. It deliberately omits account IDs, tokens and deployment-author identity fields.
+
+**Interpretation constraints:**
+- Cloudflare Worker version numbers are sequential provider versions, not semantic application releases.
+- A 100% deployment allocation is not a health check.
+- Runtime health and source-commit-to-deployment alignment remain unverified.
+- D1 list metadata reports zero tables for all eight databases, while the prior direct SQL audit recorded ten tables for `symbiotyc-control-state`; the discrepancy remains open.
+- Only the primary Cloudflare account was read. The secondary profile was not accessed.
+
+The next reconciliation stage must bind each deployed Worker version to a source commit or immutable build artifact, then add independent health and E2E evidence. The provider snapshot is a dated observation, not an authorization source or a deployment command.
