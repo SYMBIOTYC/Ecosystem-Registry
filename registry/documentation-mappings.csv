@@ -1,0 +1,38 @@
+repository,visibility,mapping_status,sector_wiki_url,evidence
+SYMBIOTYC/CY-cyborg_model,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/CYIDE,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/cy-cli,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/CY_CLI,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/cy-api-worker,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/tokio-tungstenite,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/tungstenite-rs,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/crossterm,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/SYMBIOTYC-CLOUD,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/CLOUD,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SYMBIOTYC/CLOUD-COMPUTE,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SYMBIOTYC/CLOUD-CPU,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SYMBIOTYC/CLOUD-VPS,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/Worker-Registry,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/Ecosystem-Registry,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SYMBIOTYC/SYMBIOTYC-PLUGINS,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SYMBIOTYC/PLUGINS,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SYMBIOTYC/GROUP,public,VERIFIED,https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md,Verified public component catalog lists this exact repository and sector
+SpineAnimator/back-cloudflare,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/back-deno,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/back-supabase,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/back-fly,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/spine-animator-private,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/CYBORG,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/Spine-Resize,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/spine-atelier-library,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/spine-animation-library,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/spine-web-source,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/SpineAnimator.github.io,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/sa-public-runner,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/Spine-Link-project-export,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/Native-360-Editor,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/2Spine-visual-audit,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/spine-scripts,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/sa-psd-tool-runner,public,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
+SpineAnimator/SA-wiki,private,UNMAPPED,,No verified public component-specific sector destination established; private Wiki links intentionally excluded from public registry
