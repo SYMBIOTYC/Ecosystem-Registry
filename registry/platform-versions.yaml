@@ -38,6 +38,14 @@ provider_snapshots:
       compatibility_date: "Workers runtime compatibility target, not application release."
       d1_provider_version: "Provider API field, not application release version."
     health_status: "not_checked"
+    bindings_snapshot_ref: "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/dafe2170bb5cacf3fac148eb5745e944d81c693e/registry/cloudflare-primary-bindings-2026-12-02.json"
+    d1_catalog_snapshot_ref: "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/dafe2170bb5cacf3fac148eb5745e944d81c693e/registry/cloudflare-primary-d1-catalog-2026-12-02.json"
+    observed_dependency_edges: 14
+    d1_catalog_summary:
+      d1_databases: 8
+      sqlite_table_objects: 36
+      user_tables_excluding_cf_kv: 28
+      migration_records_observed: 3
     source_to_deployment_alignment: "unverified"
 
 components:

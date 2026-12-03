@@ -88,3 +88,13 @@ The snapshot is pinned to a Wiki commit rather than a mutable branch. It deliber
 - Only the primary Cloudflare account was read. The secondary profile was not accessed.
 
 The next reconciliation stage must bind each deployed Worker version to a source commit or immutable build artifact, then add independent health and E2E evidence. The provider snapshot is a dated observation, not an authorization source or a deployment command.
+
+## Binding and database catalog evidence
+
+The primary Cloudflare snapshot is now linked to two additional immutable observations:
+
+- **Worker binding graph:** 16 Worker settings inspected, 14 configured dependency edges across service, D1, KV, Durable Object and rate-limit bindings. The snapshot stores only binding names/types and resource identifiers; secret values are excluded.
+- **D1 schema catalog:** all eight D1 databases inspected through read-only SQLite catalog queries. The snapshot records 36 SQLite table objects, 28 user tables after excluding `_cf_KV`, and three migration records for `symbiotyc-group-compute-state`.
+
+These are configuration/schema observations, not application-level E2E verification. Unmapped resources remain unresolved rather than assumed unused. The D1 provider list's `num_tables: 0` is not treated as authoritative after direct SQL catalog readback.
+

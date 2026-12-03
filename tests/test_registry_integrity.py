@@ -133,6 +133,13 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
         self.assertEqual(cloudflare["resource_counts"], {"workers": 16, "d1_databases": 8, "kv_namespaces": 6, "queues": 2, "durable_object_namespaces": 1})
         self.assertTrue(cloudflare["snapshot_ref"].endswith("cloudflare-primary-runtime-2026-12-02.json"))
         self.assertEqual(cloudflare["health_status"], "not_checked")
+        self.assertTrue(cloudflare["bindings_snapshot_ref"].endswith("cloudflare-primary-bindings-2026-12-02.json"))
+        self.assertTrue(cloudflare["d1_catalog_snapshot_ref"].endswith("cloudflare-primary-d1-catalog-2026-12-02.json"))
+        self.assertRegex(cloudflare["snapshot_ref"], r"/blob/[0-9a-f]{40}/")
+        self.assertRegex(cloudflare["bindings_snapshot_ref"], r"/blob/[0-9a-f]{40}/")
+        self.assertRegex(cloudflare["d1_catalog_snapshot_ref"], r"/blob/[0-9a-f]{40}/")
+        self.assertEqual(cloudflare["observed_dependency_edges"], 14)
+        self.assertEqual(cloudflare["d1_catalog_summary"], {"d1_databases": 8, "sqlite_table_objects": 36, "user_tables_excluding_cf_kv": 28, "migration_records_observed": 3})
 
 
 if __name__ == "__main__":
