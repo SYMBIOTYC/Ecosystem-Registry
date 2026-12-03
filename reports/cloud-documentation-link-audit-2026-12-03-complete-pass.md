@@ -121,3 +121,26 @@ No README-only fix PRs were opened in this pass because the sector mapping neede
 7. Re-fetch every committed README and report exact head SHAs and CI evidence after each PR.
 
 **Conclusion:** The 85-row registry vs 83 owner-list difference is reconciled as above. Root README fetch coverage is 38/38 repositories (36 files, one missing README, one empty repository). Ten of 36 fetched root READMEs have the required heading and public API/site links. Twelve nested README paths were audited. Ecosystem-wide compliance remains **NOT VERIFIED**.
+
+
+## 8. Follow-on documentation PRs and machine-gate evidence (2026-12-03)
+
+### Central registry and CI gate
+- Audit report PR #15: https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/15. Report commit currently on `docs/cloud-link-audit-2026-12-03`; prior baseline workflow run `47114233069` completed `success`.
+- Compliance-gate PR #16: https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/16. Head SHA `3a7f73785c5893b2ad2a1b893271a51dfd8c7946`; changed files include the mapping ledger, validator, tests, workflow, and central README. The `catalog-sync-tests` check run `47138229634` completed `success`. The new gate checks registry mapping completeness, visibility parity, public-only sector URLs, central README canonical links, and requires a VERIFIED sector mapping for newly added first-party registry rows. It deliberately does not claim remote cross-repository README enforcement; private repository reads require a separate authorized audit identity.
+- Proposed mapping ledger contains 37 first-party organization rows. Seven have verified public component-catalog destinations: `SYMBIOTYC/CLOUD`, `CLOUD-COMPUTE`, `CLOUD-CPU`, `CLOUD-VPS`, `Ecosystem-Registry`, `PLUGINS`, and `GROUP`. The remaining 30 rows are explicitly `UNMAPPED`; no private Wiki deep paths are stored in the public registry.
+
+### Deterministic README-only PRs
+- `SYMBIOTYC/CLOUD-COMPUTE/README.md`: PR #7 https://github.com/SYMBIOTYC/CLOUD-COMPUTE/pull/7; commit `39c1cd5a73c90ab434ffa78f2791863222bbddd3`; blob `96ecf35b141a9510616684c77f7152f8fa313a2b`. Both repository validation and Ubuntu bootstrap checks completed successfully.
+- `SYMBIOTYC/CLOUD-CPU/README.md`: PR #7 https://github.com/SYMBIOTYC/CLOUD-CPU/pull/7; commit `dbea1a541e7e4b42ba43585fd66ef4da146583a6`; blob `87c594e0ec336bbd007deba0b80703fcc4a32889`. Both repository validation and Ubuntu bootstrap checks completed successfully.
+- `SYMBIOTYC/CLOUD-VPS/README.md`: PR #7 https://github.com/SYMBIOTYC/CLOUD-VPS/pull/7; commit `25471af48d7b6312a8e3abb27af06977308255f6`; blob `0ea13596868e0b5dc7c1b71f9e5c920ac298f9a5`. Both repository validation and Ubuntu bootstrap checks completed successfully.
+- `SYMBIOTYC/GROUP/README.md`: PR #32 https://github.com/SYMBIOTYC/GROUP/pull/32; commit `cb7dd3f50e5796bd06593f3757e0fa7de7dbc414`; blob `4fd56e061ed5b82fdbca46128262a69cb68b7941`. Schema conformance passed; runtime tests were still in progress at the time of this report update.
+- `SYMBIOTYC/PLUGINS/README.md`: PR #38 https://github.com/SYMBIOTYC/PLUGINS/pull/38; commit `e5fd88d75990aaecfcf5e8ae52a018b9bd94df31`; blob `a26dd535194925a255fb4d2e904849ab26e461a9`. Event-contract validation completed successfully.
+- `SYMBIOTYC/CLOUD/README.md` was not given a duplicate README PR because existing open PR #3 already changes that README: https://github.com/SYMBIOTYC/CLOUD/pull/3. A review comment records that its branch README includes a private Cloud Wiki URL and asks that the private URL be removed before merge. The current main README does not contain that URL. No automatic merge or branch modification was performed.
+
+### Private plugin README PRs
+- `SYMBIOTYC/SYMBIOTYC-PLUGINS/plugins/amphetamine/README.md`: PR #64 https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/64; commit `b35e4b508aad72afad7b575c1a5fb16b5729d199`; blob `9000a16356b6760b929452ebf3ab6ce99b8cf007`. Verified the required heading, public API/site links, private Wiki landing page, and exact Compute Infrastructure / AMPHETAMIN MCP sector document.
+- `SYMBIOTYC/SYMBIOTYC-PLUGINS/catalog/README.md`: PR #65 https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/65; commit `6308748e226ead8a768af45267b5af1c45f13174`; blob `389f3c55d102f7607b4c4897bc549baea3564477`. Verified the required heading, public API/site links, private Wiki landing page, and plugin workflow architecture page.
+- Both PRs change exactly one README path. No CI result beyond the observed skipped Proof checks is claimed for these two PRs.
+
+All listed PRs remain reviewable and unmerged. This pass did not write directly to any default branch or modify production configuration, credentials, source-code behavior, or deployments.
