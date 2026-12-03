@@ -80,12 +80,19 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
         counts = (ROOT / "registry" / "counts.md").read_text(encoding="utf-8")
         with (ROOT / "registry" / "repositories.csv").open(encoding="utf-8", newline="") as stream:
             repositories = list(csv.DictReader(stream))
-        self.assertEqual(len(repositories), 85)
-        self.assertEqual(sum(row["owner"] == "SYMBIOTYC" for row in repositories), 19)
-        self.assertIn("| `SYMBIOTYC` | 19 |", counts)
-        self.assertIn("**Total repository records** | **85**", counts)
+        self.assertEqual(len(repositories), 86)
+        self.assertEqual(sum(row["owner"] == "SYMBIOTYC" for row in repositories), 20)
+        self.assertIn("| `SYMBIOTYC` | 20 |", counts)
+        self.assertIn("**Total repository metadata records** | **86**", counts)
         self.assertIn("**Total** | **72**", counts)
 
+    def test_empty_and_deprecated_repository_lifecycle_states_are_explicit(self):
+        with (ROOT / "registry" / "repositories.csv").open(encoding="utf-8", newline="") as stream:
+            rows = {row["repository"]: row for row in csv.DictReader(stream)}
+        self.assertEqual(rows["ukraine-devs/Wiki"]["lifecycle_status"], "EMPTY_REPOSITORY")
+        self.assertEqual(rows["SpineAnimator/CYBORG"]["lifecycle_status"], "EMPTY_REPOSITORY")
+        self.assertEqual(rows["SpineAnimator/spine-scripts"]["lifecycle_status"], "DEPRECATED")
+        self.assertIn("SYMBIOTYC/company-history", rows)
 
     def test_platform_version_registry_preserves_source_and_runtime_version_boundaries(self):
         registry = yaml.safe_load((ROOT / "registry" / "platform-versions.yaml").read_text(encoding="utf-8"))
