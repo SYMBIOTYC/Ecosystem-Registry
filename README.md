@@ -30,3 +30,19 @@ The SpineAnimator SA-Wiki documents the owner-declared operating model that SYMB
 
 ## Snapshot caveat
 All numbers are scoped and date-stamped. The two awesome-selfhosted repositories are external partner sources, not SYMBIOTYC-owned assets. Six external self-hosted software records remain catalog candidates. The first-party GROUP control-plane tool has three read-only invocations configured through AMPHETAMIN, but remains deployed_unverified until an authenticated external MCP round-trip passes; its approval endpoints are source-only and not active.
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- [Public component catalog](https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md)
+- [Documentation link governance](docs/documentation-link-governance.md)
+- [Repository-specific mapping ledger](registry/documentation-mappings.csv)
+
+### Ownership
+- Public API contracts and catalogs: [SYMBIOTYC/CLOUD](https://github.com/SYMBIOTYC/CLOUD)
+- Repository and component inventory: this repository
+- Private platform architecture: maintained in the access-controlled Cloud Wiki; no private deep paths are published here.
