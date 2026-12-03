@@ -125,7 +125,6 @@ The following PRs were opened as separate review units. They remain reviewable a
 - [CY_CLI release README #7](https://github.com/SYMBIOTYC/CY_CLI/pull/7) — `382c934a464209f368022d813a3fdec0b45a7ae5`.
 - [CY_CLI macOS bridge README #8](https://github.com/SYMBIOTYC/CY_CLI/pull/8) — `f18e17a5ab0025becffaa8cf6204911f1feb4a18`.
 - [CY API Worker README #1](https://github.com/SYMBIOTYC/cy-api-worker/pull/1) — `9072f251b0635c5f8324cd7c9e0049a383771e1e`.
-- [Spine-Link-related private plugin README #66](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/66) — `d24b35f75baa8e3ac9d3988d7298524d77f67b00` (listed above; not a second change).
 
 The CYIDE README change was committed to branch `docs/cloud-links-cyide-2026-12-03` at blob `9a6207896a3be3019074c414ae1696b9ec91211b`, but PR creation was rejected by GitHub with 403 `Resource not accessible by integration`. No direct write to the default branch was made.
 
