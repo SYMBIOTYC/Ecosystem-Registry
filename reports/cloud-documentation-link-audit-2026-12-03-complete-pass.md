@@ -140,3 +140,19 @@ Existing CLOUD PR #3 was not duplicated. A review comment records a public/priva
 6. The current public report intentionally omits all private deep paths and private blob IDs. A previously merged version contained private path references; this revision removes those references from the current public document. Git history was not rewritten.
 
 **Conclusion:** The registry census is corrected to 86 metadata records, root and explicitly linked nested README coverage has been extended, and many README-only PRs are available for review. Overall ecosystem documentation-link compliance remains **PARTIAL / NOT VERIFIED**.
+
+## 8. Additional deterministic README PRs created after the initial remediation batch
+
+- [Worker-Registry README #5](https://github.com/SYMBIOTYC/Worker-Registry/pull/5) — `11483737d7f63794fc01464a06ce23e26a2568ac`; replaces invalid placeholder Wiki labels with the public catalog and explicit `UNMAPPED` status.
+- [back-cloudflare README #1](https://github.com/SpineAnimator/back-cloudflare/pull/1) — `2357bc641497379d9f415aca075b2cdbf6920cb6`.
+- [back-deno README #1](https://github.com/SpineAnimator/back-deno/pull/1) — `d5be2e31f1561acec89fa09d20a6812e32f0c848`.
+- [back-supabase README #1](https://github.com/SpineAnimator/back-supabase/pull/1) — `27dd506c173376fdb2766c2f045847e0b0a86a2f`.
+- [back-fly README #1](https://github.com/SpineAnimator/back-fly/pull/1) — `acedd6e4a0ad81bf3dbeeaef3611aad3f87761f4`.
+
+The four backend adapter repositories still have placeholder-level descriptions. Their PRs add common public navigation and explicitly retain `UNMAPPED` until the adapter's maintained status, role and canonical sector page are independently established.
+
+## 9. Inventory reconciliation PR
+
+- [Ecosystem-Registry PR #18](https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/18) — head commit `85a8ae709dedb300eab39d7736ce5d6d99438812` at the time of opening.
+- Changes are limited to repository metadata, counts, sector mapping ledger, tests, review queue and public audit documentation.
+- The PR is reviewable and unmerged. No CI run or successful CI check had been observed at the time of this report entry.
