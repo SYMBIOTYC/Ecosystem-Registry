@@ -25,3 +25,11 @@
 
 ## Inventory boundary
 The 44 repositories under `vladleopold` are an owner-scoped candidate inventory. They are not automatically counted as SYMBIOTYC-owned assets. Private source repositories are recorded by metadata only.
+
+## 2026-12-03 owner-inventory correction
+- Add `SYMBIOTYC/company-history`, confirmed in the SYMBIOTYC owner listing and documented by its root README; deployment remains unverified.
+- Direct GitHub metadata confirms `ukraine-devs/Wiki` exists, is public and not archived, but is empty (size 0) and absent from the owner-list result. Keep it as `EMPTY_REPOSITORY`, not a missing/archived repository.
+- Mark `SpineAnimator/CYBORG` as `EMPTY_REPOSITORY` and `SpineAnimator/spine-scripts` as `DEPRECATED`.
+- The 44 personal-owner vladleopold repositories remain candidate inventory and are not attributed to SYMBIOTYC.
+- Corrected inventory target: 84 owner-scope repositories plus 2 external partner sources = 86 metadata records.
+- Component-specific sector mappings remain subject to the public/private boundary and explicit `UNMAPPED` remediation.
