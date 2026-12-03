@@ -33,7 +33,7 @@ class CloudDocumentationComplianceTests(unittest.TestCase):
             "repository": "SYMBIOTYC/GROUP",
             "visibility": "public",
             "mapping_status": "VERIFIED",
-            "sector_wiki_url": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/Architecture/Compute-Infrastructure/README.md",
+            "sector_wiki_url": "https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md",
             "evidence": "Verified Compute Infrastructure index",
         }])
         self.readme.write_text(
@@ -66,7 +66,7 @@ class CloudDocumentationComplianceTests(unittest.TestCase):
             "repository", "visibility", "mapping_status", "sector_wiki_url", "evidence",
         ], [
             {"repository": "SYMBIOTYC/GROUP", "visibility": "public", "mapping_status": "VERIFIED",
-             "sector_wiki_url": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/Architecture/Compute-Infrastructure/README.md",
+             "sector_wiki_url": "https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md",
              "evidence": "Verified"},
             {"repository": "SpineAnimator/New-Service", "visibility": "private", "mapping_status": "UNMAPPED",
              "sector_wiki_url": "", "evidence": "Pending sector owner review"},
@@ -80,7 +80,7 @@ class CloudDocumentationComplianceTests(unittest.TestCase):
             "repository", "visibility", "mapping_status", "sector_wiki_url", "evidence",
         ], [{
             "repository": "SYMBIOTYC/GROUP", "visibility": "private", "mapping_status": "VERIFIED",
-            "sector_wiki_url": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/Architecture/Compute-Infrastructure/README.md",
+            "sector_wiki_url": "https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md",
             "evidence": "Verified",
         }])
         errors = validate_inventory(self.inventory, self.mappings, self.readme)
