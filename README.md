@@ -2,9 +2,9 @@
 
 Canonical inventory for the SYMBIOTYC technology ecosystem and explicitly related projects.
 
-**Snapshot:** 2026-12-02  
+**Snapshot:** 2026-12-03  
 **Asset records:** 72  
-**Repository metadata records:** 85
+**Repository metadata records:** 86
 
 ## Start here
 - [Documentation Link Governance](docs/documentation-link-governance.md) — mandatory README navigation contract, public/private link boundaries, sector mapping, CI audit design and rollout acceptance criteria.
