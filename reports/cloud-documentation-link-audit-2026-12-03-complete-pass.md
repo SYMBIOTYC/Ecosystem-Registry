@@ -156,3 +156,15 @@ The four backend adapter repositories still have placeholder-level descriptions.
 - [Ecosystem-Registry PR #18](https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/18) — head commit `85a8ae709dedb300eab39d7736ce5d6d99438812` at the time of opening.
 - Changes are limited to repository metadata, counts, sector mapping ledger, tests, review queue and public audit documentation.
 - The PR is reviewable and unmerged. No CI run or successful CI check had been observed at the time of this report entry.
+
+## 10. Further root README corrections
+
+- [CYBORG model README #2](https://github.com/SYMBIOTYC/CY-cyborg_model/pull/2) — `ec7f05d77f034d85e452b576c64109c42c5088fc`; creates the previously missing root README, documents existing public technical pages and keeps the dedicated CYBORG Wiki mapping `UNMAPPED`.
+- [Worker Registry README #5](https://github.com/SYMBIOTYC/Worker-Registry/pull/5) — `11483737d7f63794fc01464a06ce23e26a2568ac`; replaces non-resolving placeholder sector labels with a public catalog link and explicit remediation state.
+- [tokio-tungstenite README #1](https://github.com/SYMBIOTYC/tokio-tungstenite/pull/1) — `86458621e58adf7b4f495b4adcb9fbec8fe0323b`.
+- [tungstenite-rs README #1](https://github.com/SYMBIOTYC/tungstenite-rs/pull/1) — `edcc5f8d5f9bc2b6c16663d81d595f12fb176460`.
+- [crossterm README #1](https://github.com/SYMBIOTYC/crossterm/pull/1) — `0295545180748fc2eaa8eaba15bd8a14c4701b0f`.
+
+The three dependency repositories have repository metadata descriptions identifying their CY-specific proxy/terminal changes. Their PRs retain the upstream project documentation links, add the public Cloud entry points, and mark the exact CY sector mapping UNMAPPED pending a canonical page. These are not counted as verified sector mappings.
+
+The CYIDE README section was committed to the branch `docs/cloud-links-cyide-2026-12-03` at commit/blob `9a6207896a3be3019074c414ae1696b9ec91211b`; the GitHub integration rejected PR creation with 403 `Resource not accessible by integration`. This remains a review blocker; no direct write to the default branch was made.
