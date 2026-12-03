@@ -26,7 +26,7 @@ Every root README was fetched from the default branch. The two exceptions are di
 | SYMBIOTYC/CY_CLI | 11f91d73460566d8949850619906964e2d0d84af | MISSING |
 | SYMBIOTYC/cy-api-worker | f8f2010c4914075092452b9b9540be5638ae34cc | MISSING |
 | SYMBIOTYC/tokio-tungstenite | 705f8506c2c56fd2a71b55f64671e858d0dfd764 | MISSING |
-| SYMBIOTYC/tungstenite-rs | ba70ed28fc67400a2fdb6f32053def95a0340fead | MISSING |
+| SYMBIOTYC/tungstenite-rs | ba70ed28fc6740a2fdb6f32053def95a0340fead | MISSING |
 | SYMBIOTYC/crossterm | 8b92b50e483e5162bc4dfec7c5cbc4b8d194082e | MISSING |
 | SYMBIOTYC/SYMBIOTYC-CLOUD | 2077b8a915297885034b1594adaf70a15a95a2e9 | HEADING + API + SITE |
 | SYMBIOTYC/CLOUD | f867979eb88d7adce3caa2537ee2740da6ea948f | HEADING + API + SITE |
