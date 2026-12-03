@@ -1,16 +1,16 @@
-# Snapshot counts — 2026-12-02
+# Snapshot counts — 2026-12-03
 
 ## GitHub repository inventory
 | Owner | Repositories visible |
 |---|---:|
-| `SYMBIOTYC` | 19 |
+| `SYMBIOTYC` | 20 |
 | `SpineAnimator` | 18 |
 | `vladleopold` | 44 |
 | `ukraine-devs` | 2 |
 | `awesome-selfhosted` | 2 |
-| **Total repository records** | **85** |
+| **Total repository records** | **86** |
 
-The SYMBIOTYC owner-scope count was reconciled against GitHub on 2026-12-02; the newly recorded repository is `SYMBIOTYC/GROUP`. The two `awesome-selfhosted` repositories are external partner catalog sources, not SYMBIOTYC-owned repositories. These are repository metadata records, not distinct products or production services. The vladleopold inventory is owner-scoped and is not automatically attributed to SYMBIOTYC. Private repositories are included only as metadata; no private source is reproduced.
+The SYMBIOTYC owner-scope count was reconciled against the authorized GitHub listing on 2026-12-03; `SYMBIOTYC/company-history` was added after its omission from the prior 2026-12-02 snapshot. The previous snapshot recorded 19 SYMBIOTYC repositories; the current listing and registry contain 20. `SYMBIOTYC/GROUP` was added in the preceding reconciliation. The two `awesome-selfhosted` repositories are external partner catalog sources, not SYMBIOTYC-owned repositories. These are repository metadata records, not distinct products or production services. The vladleopold inventory is owner-scoped and is not automatically attributed to SYMBIOTYC. Private repositories are included only as metadata; no private source is reproduced.
 
 ## Asset records by type
 | Type | Count |
@@ -30,7 +30,7 @@ The SYMBIOTYC owner-scope count was reconciled against GitHub on 2026-12-02; the
 | **Total** | **72** |
 
 ## Important distinctions
-- Repository count: 84.
+- Repository count: 86.
 - Asset-record count: 72.
 - Confirmed production service count: **0 verified in this snapshot**.
 - Five Service records describe development/local or workflow components; none is independently verified as a production service.
