@@ -168,3 +168,64 @@ The four backend adapter repositories still have placeholder-level descriptions.
 The three dependency repositories have repository metadata descriptions identifying their CY-specific proxy/terminal changes. Their PRs retain the upstream project documentation links, add the public Cloud entry points, and mark the exact CY sector mapping UNMAPPED pending a canonical page. These are not counted as verified sector mappings.
 
 The CYIDE README section was committed to the branch `docs/cloud-links-cyide-2026-12-03` at commit/blob `9a6207896a3be3019074c414ae1696b9ec91211b`; the GitHub integration rejected PR creation with 403 `Resource not accessible by integration`. This remains a review blocker; no direct write to the default branch was made.
+
+
+## 11. Fresh revalidation — 2026-12-04
+
+This section supersedes the earlier README baseline counts and PR #18 CI note above. It records a fresh connected-owner listing and default-branch README fetch pass; it does not claim ecosystem-wide compliance.
+
+### Owner census and lifecycle
+
+- Connected owner listings returned 83 repositories: SYMBIOTYC 20 (17 public, 3 private), SpineAnimator 18 (13 public, 5 private), vladleopold 44 (30 public, 14 private), and ukraine-devs 1 (public). All 83 returned repository objects explicitly report `archived=false`.
+- A separate repository-metadata lookup confirmed `ukraine-devs/Wiki` exists, is public, has default branch `main`, size 0, and `archived=false`; it remains absent from the owner-list response and is classified `EMPTY_REPOSITORY`.
+- The reconciled inventory is 84 known owner-scope repository records plus two external awesome-selfhosted partner records = 86 metadata records. The 44 vladleopold repositories remain personal-owner candidates and are not attributed to SYMBIOTYC. `ukraine-devs/GracePlan` remains a separately owned candidate; its owner listing alone does not prove first-party SYMBIOTYC ownership.
+- The 38 SYMBIOTYC and SpineAnimator repositories are the confirmed first-party organization scope used for the root README audit. `SpineAnimator/CYBORG` is empty; `SpineAnimator/spine-scripts` is deprecated and excluded from active remediation.
+
+### Current first-party root README baseline
+
+All 38 first-party repository roots were checked. Thirty-six default-branch README files were fetched; `SYMBIOTYC/CY-cyborg_model/README.md` is absent on the default branch and `SpineAnimator/CYBORG` is empty. Eleven of the 36 fetched files contain the exact required heading, Public API Wiki URL and Public Site URL:
+
+| Repository | Path | Current README blob SHA |
+|---|---|---|
+| SYMBIOTYC/SYMBIOTYC-CLOUD | README.md | `2077b8a915297885034b1594adaf70a15a95a2e9` |
+| SYMBIOTYC/CLOUD | README.md | `f867979eb88d7adce3caa2537ee2740da6ea948f` |
+| SYMBIOTYC/CLOUD-COMPUTE | README.md | `fd14346cee4ad9276dd090cec168d452951d52b6` |
+| SYMBIOTYC/CLOUD-CPU | README.md | `651b71fc5631d2ce44e41015c66dd5ffbe775896` |
+| SYMBIOTYC/CLOUD-VPS | README.md | `68572161dafce70384b906ba59cfdfa6004362c2` |
+| SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI | README.md | `66df343c0600df3297725068f488272cbc1aade2` |
+| SYMBIOTYC/Worker-Registry | README.md | `613fe3520eee5e4e2808c4419d25480d2c732d95` |
+| SYMBIOTYC/Ecosystem-Registry | README.md | `ab8268c6f2f190c86917e5f6d7b60303981935ca` |
+| SYMBIOTYC/SYMBIOTYC-PLUGINS | README.md | `f47f8c232c17335b900617c24617722e670c1a14` |
+| SYMBIOTYC/PLUGINS | README.md | `ab64f49661f9f9cef6ce322888b7d67cd8950ec1` |
+| SYMBIOTYC/GROUP | README.md | `65e0e2d9627d876aef62dae614bf45aef0ef2c79` |
+
+The other 25 fetched root READMEs still lack at least one of those three baseline elements: `SYMBIOTYC/CYIDE`, `SYMBIOTYC/cy-cli`, `SYMBIOTYC/CY_CLI`, `SYMBIOTYC/cy-api-worker`, `SYMBIOTYC/tokio-tungstenite`, `SYMBIOTYC/tungstenite-rs`, `SYMBIOTYC/crossterm`, `SYMBIOTYC/company-history`, `SpineAnimator/back-cloudflare`, `SpineAnimator/back-deno`, `SpineAnimator/back-supabase`, `SpineAnimator/back-fly`, `SpineAnimator/spine-animator-private`, `SpineAnimator/Spine-Resize`, `SpineAnimator/spine-atelier-library`, `SpineAnimator/spine-animation-library`, `SpineAnimator/spine-web-source`, `SpineAnimator/SpineAnimator.github.io`, `SpineAnimator/sa-public-runner`, `SpineAnimator/Spine-Link-project-export`, `SpineAnimator/Native-360-Editor`, `SpineAnimator/2Spine-visual-audit`, `SpineAnimator/spine-scripts`, `SpineAnimator/sa-psd-tool-runner`, and `SpineAnimator/SA-wiki`.
+
+The three private root READMEs that currently include the private Wiki landing page are `SYMBIOTYC/SYMBIOTYC-CLOUD`, `SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI`, and `SYMBIOTYC/SYMBIOTYC-PLUGINS`. No private Wiki URL was added to a public repository in this audit.
+
+### Sector mapping status
+
+The current mapping ledger on the inventory-remediation branch contains 38 first-party rows: seven `VERIFIED` public component-catalog mappings and 31 `UNMAPPED` rows. The seven verified entries are `SYMBIOTYC/CLOUD`, `SYMBIOTYC/CLOUD-COMPUTE`, `SYMBIOTYC/CLOUD-CPU`, `SYMBIOTYC/CLOUD-VPS`, `SYMBIOTYC/Ecosystem-Registry`, `SYMBIOTYC/PLUGINS`, and `SYMBIOTYC/GROUP`. Their shared public catalog destination is `https://github.com/SYMBIOTYC/CLOUD/blob/main/docs/component-catalog.md`; the catalog contains the corresponding component entries. A shared architecture index or an explicit `UNMAPPED` marker is not counted as a component-specific mapping. All other first-party mappings remain unresolved pending an authoritative, visibility-safe component page.
+
+### Independently maintained nested README coverage
+
+The private plugin parent README links 16 package/catalog README files. Ten currently committed package READMEs were fetched from the default branch; each contains the required heading, public API/site links and private Wiki landing page, but each points only to the shared plugin workflow architecture reference, not a verified package-specific sector page. Six additional package/catalog README changes are already in open review PRs #64–#69 in `SYMBIOTYC/SYMBIOTYC-PLUGINS`; their committed head versions were fetched and compared by blob SHA:
+
+| PR | Head commit | Committed README blob | Sector assessment |
+|---|---|---|---|
+| [#64](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/64) | `b35e4b508aad72afad7b575c1a5fb16b5729d199` | `9000a16356b6760b929452ebf3ab6ce99b8cf007` | Specific AMPHETAMIN MCP/compute documentation linked |
+| [#65](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/65) | `6308748e226ead8a768af45267b5af1c45f13174` | `389f3c55d102f7607b4c4897bc549baea3564477` | Shared plugin architecture only; package-specific mapping not established |
+| [#66](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/66) | `d24b35f75baa8e3ac9d3988d7298524d77f67b00` | `1f2beb3771d42b953bcb48e42c23c28f31f3713d` | Specific Spine-Link SA documentation linked |
+| [#67](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/67) | `8d3d3ae3c12446d13bfdd088e5b4c6d000808f9f` | `fe2627e22cdbf26c62aec7f5cd8dc74de7a2acf5` | Specific Kilo AI Gateway documentation linked |
+| [#68](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/68) | `93c11785a8ce699cc450c3ade9666a92690d078a` | `f057d935a79e6b820aecac609cbd43e9c19f3406` | Explicitly UNMAPPED; shared architecture is not component-specific |
+| [#69](https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS/pull/69) | `7776a05052d4d989d800b19f4085bff94bdce9ec` | `dc5c4f0b790277659984b8c3c17dcf006f353bf4` | Explicitly UNMAPPED; shared architecture is not component-specific |
+
+Two additional public nested README changes were fetched at their PR heads: `SYMBIOTYC/PLUGINS` PR [#39](https://github.com/SYMBIOTYC/PLUGINS/pull/39), commit `ea67cfb81b78709c09bfc0157e00f61c7eaa8460`, blob `cce2468baebadd19363ff69ff1528f35760a2bc0`, links the public component catalog; `SYMBIOTYC/CY_CLI` PR [#8](https://github.com/SYMBIOTYC/CY_CLI/pull/8), commit `f18e17a5ab0025becffaa8cf6204911f1feb4a18`, blob `d02e6b54b3a5380a7f01bd879ce9505f84ddbb83`, includes the required heading and public links but remains explicitly UNMAPPED. These nested paths are public repository content.
+
+The SpineAnimator documentation-only root README PRs already recorded above were re-fetched at their listed commit SHAs. Their README blobs confirm the added heading and public API/site links. Most explicitly retain `UNMAPPED`; the private Spine core and SA-Wiki branches also include the private Wiki landing page. No branch was merged. The CYIDE branch remains non-reviewable because the prior PR creation attempt was rejected with HTTP 403; no default-branch write was made.
+
+### Inventory PR and CI
+
+The existing [Ecosystem-Registry PR #18](https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/18) remains open and unmerged. Current head: `b6ad777d6cad1af10758645cd347373a73eb05f4`. Workflow run [47150347196](https://github.com/SYMBIOTYC/Ecosystem-Registry/actions/runs/47150347196) completed successfully on 2026-12-03; the `catalog-sync-tests` check passed. The separate Proof check was skipped by its configuration, not passed. The legacy commit-status endpoint remains pending with no status entries. The successful workflow validates registry/catalog tests; it does not validate live remote README content or prove overall documentation compliance.
+
+**Current conclusion:** inventory reconciliation is evidence-backed and the existing README remediation branches are reviewable, but overall documentation-link compliance remains **PARTIAL / NOT VERIFIED**. The principal blockers are 31 unresolved first-party sector mappings, the 25 root README baseline gaps on default branches, two repositories without a usable root README, and nested package READMEs whose only sector reference is a shared architecture index. No automatic merge or default-branch write occurred.
