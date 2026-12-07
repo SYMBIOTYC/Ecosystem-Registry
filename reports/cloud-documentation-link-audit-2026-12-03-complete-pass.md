@@ -242,3 +242,105 @@ The two `awesome-selfhosted` entries are external partner sources, not owner-sco
 The canonical inventory on this PR branch remains 86 metadata rows: 84 owner-scope records (including the separately evidenced empty Wiki record) and two external partner records. The mapping ledger remains 38 confirmed first-party rows, with seven public catalog mappings verified and 31 unmapped. No new sector mapping was inferred from a shared catalog link or from repository naming.
 
 PR #18 remains open and unmerged. The latest recorded PR-head commit `f098b2ab39d521ffd95d15ea7548f453c3950435` has a successful Ecosystem registry validation run (`47342716795`, completed 2026-12-04). This run re-fetched the inventory and mapping files from the PR branch and confirmed their recorded blob SHAs; the report update in this section is a subsequent documentation-only change and requires its own CI result.
+
+
+## 9. Fresh connected GitHub audit — 2026-12-07
+
+**Conclusion:** PARTIAL / NOT COMPLIANT. This update records a fresh live owner-list and README-content pass. It does not imply that prior PR-head README changes are present on default branches.
+
+### 9.1 Owner-scope reconciliation
+
+Fresh authenticated repository listings returned:
+- `SYMBIOTYC`: 20 repositories.
+- `SpineAnimator`: 18 repositories.
+- `vladleopold`: 44 repositories.
+- `ukraine-devs`: 1 repository.
+- Total returned by the four owner listings: 83.
+
+All 83 returned records reported `archived=false`. The returned names and default branches were inspected; the live `ukraine-devs` listing contains `GracePlan`, not `Wiki`. The separate `ukraine-devs/Wiki` metadata/search evidence recorded in section 8 is not replaced by this listing result; its current absence from the owner listing remains a listing discrepancy and it is not counted among the 83 returned records. It was previously independently evidenced as public, empty, and not archived. The 44 `vladleopold` repositories remain personal-owner candidates and are not promoted into confirmed SYMBIOTYC/SpineAnimator scope. The two `awesome-selfhosted` entries remain external partner records. `SpineAnimator/spine-scripts` remains deprecated by inventory classification; the fresh listing reports it is not archived. `SpineAnimator/CYBORG` is confirmed empty (size 0). No archive status is inferred for repositories outside the returned listings.
+
+The canonical PR-branch inventory remains 86 metadata records (84 owner-scope records including the separately evidenced empty Wiki record, plus two external records). The first-party organization audit scope is 38 repositories (20 SYMBIOTYC + 18 SpineAnimator). Current fetched inventory blob: `a00b1c121d5260379f7590274a862fab1f808d2e` (86 data rows). Current mapping ledger blob: `5573f725c1283379c0730400498c000d63aa8a48` (38 data rows: 7 VERIFIED, 31 UNMAPPED).
+
+### 9.2 Fresh root README fetches
+
+All 38 confirmed SYMBIOTYC and SpineAnimator root README paths were attempted against their default branches. Thirty-six files were fetched successfully, one path returned GitHub 404 (`SYMBIOTYC/CY-cyborg_model/README.md`), and one repository returned GitHub's explicit empty-repository response (`SpineAnimator/CYBORG`). A 404 for the README path is not treated as an authorization error.
+
+The required baseline check here means exact section heading `SYMBIOTYC Cloud — Documentation & Integration` plus the exact public API Wiki URL and Public Site URL. Eleven of the 36 fetched root README files contain all three:
+- `SYMBIOTYC/SYMBIOTYC-CLOUD/README.md` — blob `2077b8a915297885034b1594adaf70a15a95a2e9`
+- `SYMBIOTYC/CLOUD/README.md` — blob `f867979eb88d7adce3caa2537ee2740da6ea948f`
+- `SYMBIOTYC/CLOUD-COMPUTE/README.md` — blob `fd14346cee4ad9276dd090cec168d452951d52b6`
+- `SYMBIOTYC/CLOUD-CPU/README.md` — blob `651b71fc5631d2ce44e41015c66dd5ffbe775896`
+- `SYMBIOTYC/CLOUD-VPS/README.md` — blob `68572161dafce70384b906ba59cfdfa6004362c2`
+- `SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/README.md` — blob `c35a6f094b91ca6f5e17924f20615f2701fb22ec`
+- `SYMBIOTYC/Worker-Registry/README.md` — blob `613fe3520eee5e4e2808c4419d25480d2c732d95`
+- `SYMBIOTYC/Ecosystem-Registry/README.md` — blob `ab8268c6f2f190c86917e5f6d7b60303981935ca`
+- `SYMBIOTYC/SYMBIOTYC-PLUGINS/README.md` — blob `f47f8c232c17335b900617c24617722e670c1a14`
+- `SYMBIOTYC/PLUGINS/README.md` — blob `ab64f49661f9f9cef6ce322888b7d67cd8950ec1`
+- `SYMBIOTYC/GROUP/README.md` — blob `65e0e2d9627d876aef62dae614bf45aef0ef2c79`
+
+The other 25 fetched README files do not contain all three baseline elements:
+- `SYMBIOTYC/CYIDE/README.md` — `ca551aa2a406484cd90ab73815cc704f70742560`
+- `SYMBIOTYC/cy-cli/README.md` — `bb44fbe60912636a16f3908180648aa4b4d433b5`
+- `SYMBIOTYC/CY_CLI/README.md` — `11f91d73460566d8949850619906964e2d0d84af`
+- `SYMBIOTYC/cy-api-worker/README.md` — `f8f2010c4914075092452b9b9540be5638ae34cc`
+- `SYMBIOTYC/tokio-tungstenite/README.md` — `705f8506c2c56fd2a71b55f64671e858d0dfd764`
+- `SYMBIOTYC/tungstenite-rs/README.md` — `ba70ed28fc6740a2fdb6f32053def95a0340fead`
+- `SYMBIOTYC/crossterm/README.md` — `8b92b50e483e5162bc4dfec7c5cbc4b8d194082e`
+- `SYMBIOTYC/company-history/README.md` — `ca4e4332b618985f5a39369a939a260363ec796e`
+- `SpineAnimator/back-cloudflare/README.md` — `b4f4134f5bce19ecbc1b5ce10045667c827a9d92`
+- `SpineAnimator/back-deno/README.md` — `954f8e9e9c06f41a45494dae45df5f48c6c1e5f1`
+- `SpineAnimator/back-supabase/README.md` — `70758c26d8350aca6402580a90b0e1975befee2a`
+- `SpineAnimator/back-fly/README.md` — `2444de8690e817ef4f47755a4166f3e40d04eb94`
+- `SpineAnimator/spine-animator-private/README.md` — `16134e8395f7f09f6289dfc9062d52113a85a184`
+- `SpineAnimator/Spine-Resize/README.md` — `41239da7eb71a4e1bf87d7c1de5f022603d8f674`
+- `SpineAnimator/spine-atelier-library/README.md` — `e2133976a55fa86831535be491fad3eca6d3fa96`
+- `SpineAnimator/spine-animation-library/README.md` — `f171d943ba5e8b7897d1f56fca65fe614e91255d`
+- `SpineAnimator/spine-web-source/README.md` — `17686cf3f25617480a66792c1aae5385fcf49fef`
+- `SpineAnimator/SpineAnimator.github.io/README.md` — `17686cf3f25617480a66792c1aae5385fcf49fef`
+- `SpineAnimator/sa-public-runner/README.md` — `0c4b8e1bf1019516c49298af932c763658c5cfa4`
+- `SpineAnimator/Spine-Link-project-export/README.md` — `34fb141f1a87ad2c8290bbb0792f55bf29c47ca3`
+- `SpineAnimator/Native-360-Editor/README.md` — `7f7a788ba7a57cbefc29793509dbffea01392cb1`
+- `SpineAnimator/2Spine-visual-audit/README.md` — `7f7a788ba7a57cbefc29793509dbffea01392cb1`
+- `SpineAnimator/spine-scripts/README.md` — `aeb0904a3d5adbb3f05126bb53e3198f896fcc09`
+- `SpineAnimator/sa-psd-tool-runner/README.md` — `bb6f0b90d95f5239908f85ee92efe90a8aa814e6`
+- `SpineAnimator/SA-wiki/README.md` — `2f7a9ff2b780f6d5bdb312cd02d963d8b2079b34`
+
+The two non-file cases are `SYMBIOTYC/CY-cyborg_model/README.md` (GitHub 404; no file SHA) and `SpineAnimator/CYBORG/README.md` (repository empty; no file SHA). This produces 25 fetched baseline gaps plus two no-README exceptions. A baseline pass is not a sector-mapping pass: the mapping ledger still has 31 unresolved first-party rows. Public repositories must not be given private Wiki deep links.
+
+### 9.3 Independently maintained nested plugin README fetches
+
+The private plugin parent README's 12 independently maintained README targets were fetched again. The parent/child relationship is recorded by the parent README; no additional paths were guessed.
+
+| Path | Blob SHA | Baseline |
+|---|---|---|
+| `catalog/README.md` | `6887836d44f7edbb5361967747bac202b883215e` | MISSING |
+| `plugins/symbiotyc-remoteview/README.md` | `94ea78d7489738552acf24109e3063f66b247726` | PRESENT |
+| `plugins/symbiotyc-browser/README.md` | `675e7c67641d0231a0800fe57c346154ce7e90b7` | PRESENT |
+| `plugins/spine-export-check/README.md` | `17855a24ef1feb7ac656cc30dac462f92e200a4b` | PRESENT |
+| `plugins/spine-text-animator/README.md` | `23bb3f941430b41e5d8ba36830004255c71307c5` | PRESENT |
+| `plugins/spine-rig-builder/README.md` | `f19ace567036ad68dc882b894a20f712625d163e` | PRESENT |
+| `plugins/spine-source-loader/README.md` | `543d53738f364ecdd3126d5a3cdf47e4ef3c998c` | PRESENT |
+| `plugins/spine-psd-assets/README.md` | `f4bd373422436898a46e734412479d310327eaf7` | PRESENT |
+| `plugins/room-photo-plan/README.md` | `bf85caf5b3e32670b8d675013f48ef56449bc088` | PRESENT |
+| `plugins/photo-floor-plans/README.md` | `a6da310dbb44eb34a404663522b69b985816779c` | PRESENT |
+| `plugins/bim-security/README.md` | `9312af9b4c665311a95aa120db2475b5fa6c90e5` | PRESENT |
+| `plugins/amphetamine/README.md` | `73fd469c76d5d2f85bffd3ee8b281243b5190451` | MISSING |
+
+Ten nested README files contain the required heading and both public links plus the private Wiki landing page. Most link only the shared plugin workflow hub architecture page; that shared page is not accepted as a component-specific sector mapping for each package. Some Spine-related packages also link the SA-Wiki repository, but a repository-root link alone is not evidence of an exact sector page. The catalog and AMPHETAMIN nested READMEs are baseline gaps on the current default branch. PR-head changes mentioned in older sections are not counted as default-branch compliance unless merged and re-fetched from the default branch.
+
+### 9.4 Mapping, PR and CI state
+
+The PR-branch mapping ledger still has 38 first-party rows: seven `VERIFIED` public catalog mappings (`SYMBIOTYC/CLOUD`, `CLOUD-COMPUTE`, `CLOUD-CPU`, `CLOUD-VPS`, `Ecosystem-Registry`, `PLUGINS`, `GROUP`) and 31 `UNMAPPED`. The common public catalog URL is a verified destination for those seven repository entries; it is not used to infer sector pages for the remaining rows.
+
+The existing [Ecosystem-Registry PR #18](https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/18) remains open and unmerged. Its previously reported PR-head commit `232f160ffba0d123ffe9ccd17453ff24179bf238` has a fresh GitHub Actions workflow run `47523890945` completed with conclusion `success`. This validates the registry workflow only, not remote README compliance. The older PRs #15 and #16 are closed as merged; PR #18 remains the active inventory/report review branch. No new duplicate PR was opened in this audit.
+
+### 9.5 Next remediation gates
+
+1. Resolve the 31 unmapped component-specific sector destinations from authoritative Wiki pages; do not substitute shared architecture indexes.
+2. Reconcile the current root README baseline gaps and check existing PRs before creating new README-only branches.
+3. Revisit the two nested plugin README gaps on the default branch; verify any existing PR branch separately and do not count unmerged changes as compliant.
+4. Recursively inspect independently maintained service/tool READMEs only where parent README or registry evidence establishes the relationship.
+5. Keep personal-owner repositories outside first-party scope until ownership/relationship evidence is explicit.
+6. Extend CI with authenticated, visibility-aware remote README checks; the existing successful registry workflow does not perform this task.
+
+No source-code behavior, production configuration, deployment, billing, credential, or default-branch changes were made. No PR was merged. Public report content contains no private Wiki deep paths, secrets, customer data, private logs, or artifacts.
