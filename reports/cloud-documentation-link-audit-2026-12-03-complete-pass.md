@@ -344,3 +344,18 @@ The existing [Ecosystem-Registry PR #18](https://github.com/SYMBIOTYC/Ecosystem-
 6. Extend CI with authenticated, visibility-aware remote README checks; the existing successful registry workflow does not perform this task.
 
 No source-code behavior, production configuration, deployment, billing, credential, or default-branch changes were made. No PR was merged. Public report content contains no private Wiki deep paths, secrets, customer data, private logs, or artifacts.
+
+
+## 10. Fresh verification — 2026-12-08
+
+The four connected GitHub owner listings were queried again: `SYMBIOTYC` 20, `SpineAnimator` 18, `vladleopold` 44, and `ukraine-devs` 1 (83 returned repositories). The 44 personal-owner repositories remain unverified candidates, not confirmed first-party assets. No archived repositories appeared in these returned listings. The separately evidenced empty `ukraine-devs/Wiki` remains a distinct inventory record and is not counted as a result of today's owner-list call.
+
+The canonical `main` inventory `registry/repositories.csv` was fetched at blob `39af854ea6bba202a80769b03b8ca28af2a23fe8` and contains 86 data rows. The active remediation branch inventory was also fetched (blob `a00b1c121d5260379f7590274a862fab1f808d2e`); the branch mapping ledger was fetched at blob `5573f725c1283379c0730400498c000d63aa8a48` and retains 38 first-party mappings: seven VERIFIED public component-catalog entries and 31 UNMAPPED. The component catalog remains a shared catalog destination, not proof of a unique sector page for every repository.
+
+All 38 first-party root README paths were checked again from default branches: 36 files were fetched; 11 contain the exact required heading and both public URLs, 25 do not satisfy that three-element baseline, `SYMBIOTYC/CY-cyborg_model/README.md` returns a genuine GitHub 404, and `SpineAnimator/CYBORG` is explicitly empty. Private Cloud Wiki landing-page references are present in the three private SYMBIOTYC roots and the private `SpineAnimator/SA-wiki` root; public roots were not given private deep links. This baseline result does not mean the sector mapping requirement passes.
+
+The private plugin parent README currently records 15 independently maintained package READMEs plus `catalog/README.md`. All 16 were fetched again. Ten package READMEs contain the required heading, both public URLs and the authorized private landing-page reference. Six remain baseline gaps (the catalog README and five package READMEs); shared architecture links do not count as component-specific sector pages. Exact private child paths are intentionally omitted from this public report.
+
+The current PR head `e79cbe3dfaffbe0de37550d9c0d8fed0bc693ac8` has workflow run [47828125976](https://github.com/SYMBIOTYC/Ecosystem-Registry/actions/runs/47828125976) completed successfully. PR [#18](https://github.com/SYMBIOTYC/Ecosystem-Registry/pull/18) remains open, mergeable and unmerged. The successful run validates the registry workflow; it does not implement remote cross-repository README enforcement. This report-only update creates a new head and requires its own workflow result before that newer head can be marked CI-passed.
+
+No README, source-code, deployment, production configuration, credential, billing or default-branch changes were made in this verification. No private deep paths, secrets, customer data, private logs or artifacts are included here.
