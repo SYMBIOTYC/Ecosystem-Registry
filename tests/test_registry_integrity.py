@@ -39,8 +39,8 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
         registry = yaml.safe_load((ROOT / "registry" / "tools.yaml").read_text(encoding="utf-8"))
         tools = {tool["id"]: tool for tool in registry["tools"]}
         skills = {skill["id"]: skill for skill in registry["skills"]}
-        self.assertEqual(len(tools), 7)
-        self.assertEqual(len(skills), 8)
+        self.assertEqual(len(tools), 8)
+        self.assertEqual(len(skills), 9)
         self.assertEqual(registry["catalog_sources"][0]["data_revision"], "11bb4605f128bdf6f759bdbcb4eebb1876349f14")
         invocation_ids = set()
         for tool in tools.values():
@@ -51,6 +51,15 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
                     self.assertIn(invocation["status"], {"deployed_unverified", "source_only"})
                     self.assertNotIn(invocation["id"], invocation_ids)
                     invocation_ids.add(invocation["id"])
+            elif tool["id"] == "tool.symbiotyc-amphetamin-mcp":
+                self.assertEqual(tool["status"], "configured")
+                self.assertEqual(tool["deployment_status"], "deployed_unverified")
+                self.assertEqual(tool["adapter"], "streamable_http_mcp")
+                self.assertTrue(all(invocation["side_effect"] == "read" for invocation in tool["invocations"]))
+                self.assertTrue(all(invocation["status"] == "deployed_unverified" for invocation in tool["invocations"]))
+                for invocation in tool["invocations"]:
+                    self.assertNotIn(invocation["id"], invocation_ids)
+                    invocation_ids.add(invocation["id"])
             else:
                 self.assertEqual(tool["status"], "discovered")
                 self.assertEqual(tool["deployment_status"], "unverified")
@@ -58,10 +67,10 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
                     self.assertEqual(invocation["status"], "contract_only")
                     self.assertNotIn(invocation["id"], invocation_ids)
                     invocation_ids.add(invocation["id"])
-        self.assertEqual(len(invocation_ids), 17)
+        self.assertEqual(len(invocation_ids), 20)
 
         for skill in skills.values():
-            if skill["id"].startswith("skill.symbiotyc.group-"):
+            if skill["id"].startswith("skill.symbiotyc.group-") or skill["id"] == "skill.symbiotyc.amphetamin-read":
                 self.assertEqual(skill["status"], "configured")
             else:
                 self.assertEqual(skill["status"], "proposed")
@@ -76,14 +85,30 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
             known = {inv["id"] for tool in tools.values() for inv in tool["invocations"]}
             self.assertTrue(set(referenced).issubset(known))
 
+    def test_amphetamin_mcp_catalog_exposes_only_read_only_group_tools(self):
+        registry = yaml.safe_load((ROOT / "registry" / "tools.yaml").read_text(encoding="utf-8"))
+        tool = next(item for item in registry["tools"] if item["id"] == "tool.symbiotyc-amphetamin-mcp")
+        invocation_ids = {item["id"] for item in tool["invocations"]}
+        self.assertEqual(
+            invocation_ids,
+            {
+                "amphetamin.group.health",
+                "amphetamin.compute.capabilities",
+                "amphetamin.compute.get_job",
+            },
+        )
+        self.assertTrue(all(item["side_effect"] == "read" for item in tool["invocations"]))
+        self.assertFalse(any("submit" in item["id"] or "cancel" in item["id"] for item in tool["invocations"]))
+        self.assertTrue(any("authenticated" in note.lower() and "not" in note.lower() for note in tool["review_notes"]))
+
     def test_snapshot_counts_match_asset_inventory(self):
         counts = (ROOT / "registry" / "counts.md").read_text(encoding="utf-8")
         with (ROOT / "registry" / "repositories.csv").open(encoding="utf-8", newline="") as stream:
             repositories = list(csv.DictReader(stream))
-        self.assertEqual(len(repositories), 85)
-        self.assertEqual(sum(row["owner"] == "SYMBIOTYC" for row in repositories), 19)
-        self.assertIn("| `SYMBIOTYC` | 19 |", counts)
-        self.assertIn("**Total repository records** | **85**", counts)
+        self.assertEqual(len(repositories), 86)
+        self.assertEqual(sum(row["owner"] == "SYMBIOTYC" for row in repositories), 20)
+        self.assertIn("| `SYMBIOTYC` | 20 |", counts)
+        self.assertIn("**Total repository records** | **86**", counts)
         self.assertIn("**Total** | **72**", counts)
 
 

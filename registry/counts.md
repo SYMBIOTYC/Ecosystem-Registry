@@ -38,3 +38,16 @@ The SYMBIOTYC owner-scope count was reconciled against the authorized GitHub lis
 - The partner catalog is discovery-only. Catalog membership does not authorize installation, network access, credentials, or invocation.
 - Product count is a separate classification and should not be inferred from the repository count.
 - A configured homepage or successful CI workflow is not proof of a live production service.
+
+## Cloudflare provider-resource inventory — 2026-12-09
+
+| Resource family | Primary profile | Secondary profile | Total |
+|---|---:|---:|---:|
+| Worker scripts | 23 | 13 | **36** |
+| D1 databases | 10 | 0 | **10** |
+| Workers KV namespaces | 9 | 8 | **17** |
+| Queues | 4 | 0 | **4** |
+| Durable Object namespaces | 2 | 0 | **2** |
+| **Provider resource records** | **48** | **21** | **69** |
+
+These are read-only provider records across two separately scoped linked Cloudflare profiles. They are not additional product/asset records or repository records, and the secondary profile is not automatically attributed to SYMBIOTYC. All 36 Worker scripts returned deployment records, but 100% traffic allocation is not a health or end-to-end check. The four primary-profile Queues report zero producers; event delivery is not established. R2 is not enabled in either profile. Detailed provider evidence is kept in the access-controlled Cloud Wiki; no account IDs, resource UUIDs, secrets or private endpoints are copied here.
