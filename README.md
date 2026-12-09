@@ -17,7 +17,7 @@ Canonical inventory for the SYMBIOTYC technology ecosystem and explicitly relate
 - [awesome-selfhosted catalog sync](docs/awesome-selfhosted-sync.md)
 - [Taxonomy and counting rules](registry/taxonomy.md)
 - [Review queue](registry/review-queue.md)
-- [Snapshot counts](registry/counts.md)
+- [Snapshot counts](registry/counts.md) — repository, asset and separately scoped provider-resource snapshots.
 
 ## Scope
 Tracks organizations, products, projects, services, websites, tools, technologies, infrastructure, integrations, applications, interfaces, and people/teams. The Tool Registry keeps external catalog candidates separate from the first-party GROUP control-plane tool, its deployed read-only invocations, and source-only approval endpoints.
