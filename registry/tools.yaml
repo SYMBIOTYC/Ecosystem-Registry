@@ -290,6 +290,48 @@ tools:
       - "Approval endpoints are merged in GROUP source and their D1 migration is applied, but the live GROUP Worker upload was blocked; these endpoints are not active."
       - "Job dispatch remains disabled; no project quota or operation policy is configured."
 
+  - id: tool.symbiotyc-amphetamin-mcp
+    name: SYMBIOTYC AMPHETAMIN MCP
+    category: compute_control_plane_adapter
+    source_code: "https://github.com/SYMBIOTYC/GROUP"
+    software_license: "Internal"
+    status: configured
+    deployment_status: deployed_unverified
+    adapter: streamable_http_mcp
+    trust: first_party_service
+    invocations:
+      - id: amphetamin.group.health
+        method: POST
+        path: "/mcp"
+        input_schema: "MCP tools/call: group.health with Empty arguments"
+        output_schema: "GroupHealth"
+        side_effect: read
+        required_scopes: ["compute:read"]
+        retry: safe_bounded
+        status: deployed_unverified
+      - id: amphetamin.compute.capabilities
+        method: POST
+        path: "/mcp"
+        input_schema: "MCP tools/call: compute_capabilities with Empty arguments"
+        output_schema: "ComputeCapabilities"
+        side_effect: read
+        required_scopes: ["compute:jobs:read"]
+        retry: safe_bounded
+        status: deployed_unverified
+      - id: amphetamin.compute.get_job
+        method: POST
+        path: "/mcp"
+        input_schema: "MCP tools/call: compute_get_job with UUID-addressed job identifier"
+        output_schema: "ComputeJob"
+        side_effect: read
+        required_scopes: ["compute:jobs:read"]
+        retry: safe_bounded
+        status: deployed_unverified
+    skills: ["skill.symbiotyc.amphetamin-read"]
+    review_notes:
+      - "The Cloudflare Worker, GROUP Service Binding and D1 binding were read back on 2026-12-09; this is deployment/configuration evidence, not a health check."
+      - "Private package version 0.2.1 advertises exactly three read-only tools: group.health, compute_capabilities and compute_get_job."
+      - "An authenticated ChatGPT OAuth/MCP round-trip is not verified. Job submission, cancellation, dispatch and shell operations are not exposed."
 skills:
   - id: skill.web-research
     version: "0.1.0"
@@ -397,6 +439,19 @@ skills:
       - "Never accept tenant, project, actor, or scope overrides from tool arguments."
       - "Preserve tenant/project scoping and treat not-found responses as non-disclosing."
 
+  - id: skill.symbiotyc.amphetamin-read
+    version: "0.1.0"
+    status: configured
+    purpose: "Read GROUP health, tenant/project compute capabilities, and a tenant-scoped Job through the authenticated AMPHETAMIN MCP ingress."
+    requires_tools: ["tool.symbiotyc-amphetamin-mcp"]
+    requires_invocations: ["amphetamin.group.health", "amphetamin.compute.capabilities", "amphetamin.compute.get_job"]
+    approval: none_for_read_only
+    output: "ComputeReadResult"
+    guardrails:
+      - "Use only the three advertised read-only MCP tools."
+      - "Tenant, project, actor and scopes are server-derived; never pass caller overrides."
+      - "A healthy status or capability listing does not mean scheduler, dispatcher or job execution is enabled."
+      - "Do not claim job submission, cancellation, shell access or direct Worker administration."
 registry_rules:
   - "Catalog discovery never grants invocation permission."
   - "Every invocation must be schema-validated, scoped, audited, and bounded."
@@ -406,3 +461,4 @@ registry_rules:
   - "First-party GROUP read invocations are configured but deployed_unverified until an authenticated external MCP round-trip passes."
   - "Approval invocations marked source_only are not active or callable; no write/cancel tool is authorized."
   - "Never treat a Tool as a compute Worker or give it Worker Registry capacity/lease semantics."
+  - "AMPHETAMIN MCP is a read-only GROUP ingress; authenticated client E2E remains separate from provider deployment evidence."
