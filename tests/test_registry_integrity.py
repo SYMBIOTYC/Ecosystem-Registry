@@ -150,6 +150,12 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
                 self.assertIn(dependency["component_id"], known_ids)
                 self.assertTrue(dependency["evidence_ref"])
         self.assertTrue(all(c["versions"]["deployed_version"] is None for c in components))
+        worker_registry = next(c for c in components if c["component_id"] == "repo.symbiotyc-group-worker-registry")
+        self.assertEqual(worker_registry["source"]["repository"], "SYMBIOTYC/GROUP")
+        self.assertEqual(worker_registry["versions"]["source_revision"], "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d")
+        self.assertEqual(worker_registry["runtime"]["status"], "not_deployed")
+        self.assertIn("symbiotyc.compute.v1", worker_registry["contract_versions"])
+        self.assertNotIn("SYMBIOTYC/Worker-Registry", (ROOT / "registry" / "platform-versions.yaml").read_text(encoding="utf-8"))
         provider_snapshots = registry["provider_snapshots"]
         self.assertEqual(len(provider_snapshots), 1)
         cloudflare = provider_snapshots[0]
