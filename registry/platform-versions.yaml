@@ -57,7 +57,7 @@ components:
       default_branch: "main"
       commit_sha: "53a90cc26f1a6b746f0cf9e9770f35e1b7f27943"
       commit_date_utc: "2026-12-26T20:52:34Z"
-      observed_at_utc: "2026-12-02"
+      observed_at_utc: "2026-12-26"
     versions:
       source_revision: "53a90cc26f1a6b746f0cf9e9770f35e1b7f27943"
       package_version: null
@@ -83,7 +83,7 @@ components:
       default_branch: "main"
       commit_sha: "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
       commit_date_utc: "2026-12-26T20:14:04Z"
-      observed_at_utc: "2026-12-02"
+      observed_at_utc: "2026-12-26"
     versions:
       source_revision: "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
       package_version: null
