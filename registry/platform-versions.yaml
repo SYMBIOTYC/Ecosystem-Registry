@@ -186,17 +186,17 @@ components:
       - "https://github.com/SYMBIOTYC/CLOUD-VPS/commit/d5418b41ef97a2453a8be7859ab2fa3191a6fc7d"
       - "https://github.com/SYMBIOTYC/CLOUD-VPS/blob/main/README.md"
 
-  - component_id: "repo.symbiotyc-worker-registry"
-    name: "Worker Registry API Contract"
+  - component_id: "repo.symbiotyc-group-worker-registry"
+    name: "GROUP Worker Registry API Contract"
     kind: "repository"
     source:
-      repository: "SYMBIOTYC/Worker-Registry"
+      repository: "SYMBIOTYC/GROUP"
       default_branch: "main"
-      commit_sha: "e0bcb297163ed390857d8e969d2e79108cdaf97a"
-      commit_date_utc: "2026-11-29T09:19:41Z"
-      observed_at_utc: "2026-12-02"
+      commit_sha: "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
+      commit_date_utc: "2026-12-26T20:14:04Z"
+      observed_at_utc: "2026-12-26"
     versions:
-      source_revision: "e0bcb297163ed390857d8e969d2e79108cdaf97a"
+      source_revision: "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
       package_version: null
       artifact_digest: null
       deployed_version: null
@@ -204,12 +204,17 @@ components:
       upstream_version: null
     runtime:
       status: "not_deployed"
-      note: "README describes lifecycle source and tests, but no deployed registry service, HTTP handlers or persistent database."
-    contract_versions: []
-    dependencies: []
+      note: "The Worker Registry contract and migration sources live in SYMBIOTYC/GROUP. Production D1 remains at migrations 0001–0003; the registry service is not deployed or enabled."
+    contract_versions:
+      - "symbiotyc.compute.v1"
+    dependencies:
+      - component_id: "repo.symbiotyc-group"
+        relationship: "implemented-within"
+        evidence_ref: "https://github.com/SYMBIOTYC/GROUP/blob/main/docs/worker-identity-and-enrollment-contract.md"
     evidence:
-      - "https://github.com/SYMBIOTYC/Worker-Registry/commit/e0bcb297163ed390857d8e969d2e79108cdaf97a"
-      - "https://github.com/SYMBIOTYC/Worker-Registry/blob/main/README.md"
+      - "https://github.com/SYMBIOTYC/GROUP/commit/c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
+      - "https://github.com/SYMBIOTYC/GROUP/blob/main/docs/worker-identity-and-enrollment-contract.md"
+      - "https://github.com/SYMBIOTYC/GROUP/blob/main/docs/provisioner-runtime-contract.md"
 
   - component_id: "repo.symbiotyc-ecosystem-registry"
     name: "Ecosystem Registry"
