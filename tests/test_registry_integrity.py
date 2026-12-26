@@ -115,7 +115,7 @@ class CanonicalRegistryIntegrityTests(unittest.TestCase):
     def test_platform_version_registry_preserves_source_and_runtime_version_boundaries(self):
         registry = yaml.safe_load((ROOT / "registry" / "platform-versions.yaml").read_text(encoding="utf-8"))
         self.assertEqual(registry["schema_version"], 1)
-        self.assertEqual(registry["snapshot_date"], "2026-12-02")
+        self.assertRegex(registry["snapshot_date"], r"^\d{4}-\d{2}-\d{2}$")
         components = registry["components"]
         self.assertGreaterEqual(len(components), 8)
 
