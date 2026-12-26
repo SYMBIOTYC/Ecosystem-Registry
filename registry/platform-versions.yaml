@@ -1,5 +1,5 @@
 schema_version: 1
-snapshot_date: "2026-12-02"
+snapshot_date: "2026-12-26"
 registry: "SYMBIOTYC Platform Version Registry"
 authority:
   canonical_repository: "SYMBIOTYC/Ecosystem-Registry"
@@ -21,7 +21,7 @@ evidence_policy:
 provider_snapshots:
   - provider: "cloudflare"
     scope: "primary_account"
-    observed_at_utc: "2026-12-02"
+    observed_at_utc: "2026-12-26"
     snapshot_ref: "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/26572b141101b675007325ebbecb104d2ce1168f/registry/cloudflare-primary-runtime-2026-12-02.json"
     audit_ref: "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/26572b141101b675007325ebbecb104d2ce1168f/docs/cloudflare-primary-runtime-inventory-2026-12-02.md"
     resource_counts:
@@ -55,11 +55,11 @@ components:
     source:
       repository: "SYMBIOTYC/SYMBIOTYC-CLOUD"
       default_branch: "main"
-      commit_sha: "d77a10acafbf338d340a4ca1ee81baba34e28a6e"
-      commit_date_utc: "2026-12-02T15:30:37Z"
+      commit_sha: "53a90cc26f1a6b746f0cf9e9770f35e1b7f27943"
+      commit_date_utc: "2026-12-26T20:52:34Z"
       observed_at_utc: "2026-12-02"
     versions:
-      source_revision: "d77a10acafbf338d340a4ca1ee81baba34e28a6e"
+      source_revision: "53a90cc26f1a6b746f0cf9e9770f35e1b7f27943"
       package_version: null
       artifact_digest: null
       deployed_version: null
@@ -71,7 +71,7 @@ components:
     contract_versions: []
     dependencies: []
     evidence:
-      - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD/commit/d77a10acafbf338d340a4ca1ee81baba34e28a6e"
+      - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD/commit/53a90cc26f1a6b746f0cf9e9770f35e1b7f27943"
       - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD/blob/main/package.json"
       - "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/registry/infrastructure.yaml"
 
@@ -81,11 +81,11 @@ components:
     source:
       repository: "SYMBIOTYC/GROUP"
       default_branch: "main"
-      commit_sha: "c940786ac3edc7f725bdbf984ade2b63137456f7"
-      commit_date_utc: "2026-11-29T17:45:09Z"
+      commit_sha: "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
+      commit_date_utc: "2026-12-26T20:14:04Z"
       observed_at_utc: "2026-12-02"
     versions:
-      source_revision: "c940786ac3edc7f725bdbf984ade2b63137456f7"
+      source_revision: "c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
       package_version: null
       artifact_digest: null
       deployed_version: null
@@ -107,7 +107,7 @@ components:
         relationship: "worker-class-coordination"
         evidence_ref: "https://github.com/SYMBIOTYC/GROUP/blob/main/README.md"
     evidence:
-      - "https://github.com/SYMBIOTYC/GROUP/commit/c940786ac3edc7f725bdbf984ade2b63137456f7"
+      - "https://github.com/SYMBIOTYC/GROUP/commit/c29705d76cdf89ffcf85b685ffbdddd67f6fac1d"
       - "https://github.com/SYMBIOTYC/GROUP/blob/main/README.md"
       - "https://github.com/SYMBIOTYC/GROUP/blob/main/wrangler.jsonc"
 
