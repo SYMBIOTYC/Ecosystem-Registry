@@ -7,7 +7,7 @@ Canonical inventory for the SYMBIOTYC technology ecosystem and explicitly relate
 **Repository metadata records:** 86
 
 ## Start here
-- [GitHub repository and runner inventory](docs/github-repositories-inventory.md) — dated list of 81 accessible repositories with direct links, short descriptions and runner capabilities.
+- [GitHub repository and runner inventory](docs/github-repositories-inventory.md) — dated list of 82 accessible repositories with direct links, short descriptions and runner capabilities.
 - [Documentation Link Governance](docs/documentation-link-governance.md) — mandatory README navigation contract, public/private link boundaries, sector mapping, CI audit design and rollout acceptance criteria.
 - [Platform Version Registry](registry/platform-versions.yaml) — evidence-backed source revisions, explicit unknown deployed/desired versions, and dependency references for the first Cloud platform component set.
 - [Platform Version Registry operations](docs/platform-version-registry.md) — field semantics, runtime evidence rules, update procedure and v1 limitations.
