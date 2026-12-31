@@ -2,7 +2,7 @@
 
 **Account:** [vladleopold](https://github.com/vladleopold)  
 **Snapshot:** 2026-12-31  
-**Scope:** 81 repositories visible through the connected GitHub account in four owner namespaces: `vladleopold` (45), `SpineAnimator` (24), `SYMBIOTYC` (11), `ukraine-devs` (1).
+**Scope:** 82 repositories visible through the connected GitHub account in four owner namespaces: `vladleopold` (45), `SpineAnimator` (24), `SYMBIOTYC` (11), `ukraine-devs` (2).
 
 Descriptions are deliberately brief. A GitHub-hosted Actions workflow is ephemeral CI, not a persistent/self-hosted runner. A workflow or architecture document does not prove that a production worker is deployed.
 
@@ -101,11 +101,12 @@ Descriptions are deliberately brief. A GitHub-hosted Actions workflow is ephemer
 | [Windows-PC](https://github.com/SYMBIOTYC/Windows-PC) | Ephemeral Ubuntu Actions builds/restores Windows 7 + Photoshop CS6 QEMU VM; encrypted QCOW2 stored in Releases. |
 | [CLOUD-PC](https://github.com/SYMBIOTYC/CLOUD-PC) | Temporary Windows desktop session controller; dispatch/handoff to Windows-PC, Gateway/storage/restore not yet production-ready. |
 
-## ukraine-devs (1)
+## ukraine-devs (2)
 
 | Repository | Purpose / runner |
 |---|---|
 | [GracePlan](https://github.com/ukraine-devs/GracePlan) | Grace Planner website with browser UI and desktop Chromium/VNC bridge; Vercel API proxies desktop relay commands. |
+| [Wiki](https://github.com/ukraine-devs/Wiki) | Empty repository; no files or runner configuration on the default branch. |
 
 ## Runner index
 
@@ -125,7 +126,7 @@ Descriptions are deliberately brief. A GitHub-hosted Actions workflow is ephemer
 
 ## Scope and limitations
 
-- The inventory reflects repositories returned by the connected GitHub integration on 2026-12-31.
+- The inventory reflects repositories returned by the connected GitHub integration and owner-scoped GitHub repository search on 2026-12-31.
 - The four namespaces above are the owner namespaces where repositories were returned. The GitHub memberships endpoint returned no organization list, so this is not a claim that every organization membership was independently enumerated.
 - Empty repositories and placeholders are marked. Some descriptions are based on repository metadata and file layout where README details were unavailable.
 - GitHub Actions workflows are generally ephemeral. Do not infer a persistent runner or deployed service from workflow files or architecture contracts alone.
